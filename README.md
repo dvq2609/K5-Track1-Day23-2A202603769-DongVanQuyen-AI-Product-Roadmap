@@ -105,10 +105,10 @@ Giờ tính từ lúc bắt đầu thực hành; trên lịch của slide (trang
 
 ## 1. Thông tin người nộp
 
-- Họ và tên: <!-- Điền -->
-- Mã học viên: <!-- Điền -->
-- Lớp: <!-- Điền -->
-- Sản phẩm AI: <!-- Điền: một câu, sản phẩm làm gì, cho ai -->
+- Họ và tên: Đồng Văn Quyến
+- Mã học viên: 2A202603769
+- Lớp: K5 · Track 1
+- Sản phẩm AI: Trợ lý tiếp nhận yêu cầu vé xe khách bằng tiếng Việt, giúp hành khách bổ sung thông tin chuyến đi và chuyển yêu cầu đủ dữ kiện cho nhân viên nhà xe.
 
 | Nhiệm vụ | File |
 |---|---|

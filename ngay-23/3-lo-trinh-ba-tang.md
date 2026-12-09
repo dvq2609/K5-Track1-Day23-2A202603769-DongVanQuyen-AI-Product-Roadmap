@@ -1,21 +1,15 @@
 # 4 · Bảng Bây giờ / Tiếp theo / Sau này
 
-> Điền theo [Nhiệm vụ 4](../docs/07-nhiem-vu-4-lo-trinh.md). Mỗi tầng 1–2 việc lấy từ [danh sách việc](1-danh-sach-viec.md) và [các mức tự động](2-muc-tu-dong.md).
->
-> - **Bây giờ (0–3 tháng):** cam kết, có ngày giao. Đủ **8/8 dòng**.
-> - **Tiếp theo (3–6 tháng):** định hướng. Có giả thuyết, chỉ số và **ngày ra quyết định**; chưa hứa ngày giao.
-> - **Sau này (6–12 tháng):** khám phá. Ít chi tiết, **không ghi ngày**; ghi điều kiện để xem lại hoặc bỏ.
-
 | Dòng | Bây giờ (0–3 tháng) | Tiếp theo (3–6 tháng) | Sau này (6–12 tháng) |
 |---|---|---|---|
-| 1. Việc chính | <!-- Điền --> | <!-- Điền --> | <!-- Điền --> |
-| 2. Giả thuyết | <!-- Điền --> | <!-- Điền --> | <!-- Điền --> |
-| 3. Chỉ số và ngưỡng | <!-- Điền --> | <!-- Điền --> | <!-- Điền --> |
-| 4. Mức tự động | <!-- Điền: từ mức nào lên mức nào --> | <!-- Điền --> | <!-- Điền --> |
-| 5. Cổng đánh giá | <!-- Điền: chỉ số, ngưỡng, cỡ mẫu --> | <!-- Điền --> | <!-- Điền --> |
-| 6. Điều kiện cần | <!-- Điền: dữ liệu, hạ tầng, tuân thủ, con người --> | <!-- Điền --> | <!-- Điền --> |
-| 7. Căn cứ kinh tế | <!-- Điền: số từ CS9 và biên theo mức ở bảng C --> | <!-- Điền --> | <!-- Điền --> |
-| 8. Điều kiện dừng | <!-- Điền: NẾU [chỉ số] [không đạt/vượt ngưỡng] VÀO [ngày] THÌ [dừng / đổi hướng / lùi mức] --> | <!-- Điền --> | <!-- Điền --> |
+| 1. Việc chính | #1 xây bộ đề trước. #2 giao pilot tiếp nhận vé xe ở 1 nhà xe. Hoàn thành rà soát #5 trong gói pilot. | #3 kiểm định tự chuyển phiếu đúng tuyến và ca trực. | #4 xem xét giám sát theo cảnh báo ở các tuyến đã kiểm định. |
+| 2. Giả thuyết | Bộ đề giúp phát hiện sai dữ kiện trước khi gửi. Phiếu có đủ năm trường giúp nhân viên tiếp nhận yêu cầu của hành khách nhanh hơn. | Dùng danh mục tuyến và ca trực của nhà xe sẽ giúp phiếu đến đúng hàng đợi mà điều phối viên chỉ phải duyệt tối đa 30% yêu cầu. | Khi các tuyến ổn định, trưởng ca có thể xử lý ngoại lệ với tỷ lệ duyệt tối đa 10%. |
+| 3. Chỉ số và ngưỡng | Ngày 30 có ≥ 200 ca mới có đáp án và ≥ 90% đồng thuận trên 50 ca. Đến ngày 90 đạt ≥ 40 phiếu đúng trong 10 phút mỗi tuần, trong 2 tuần liên tiếp có ≥ 50 yêu cầu đủ phạm vi mỗi tuần. | ≥ 97% ca đạt trên 1.000 ca kiểm định. Tỷ lệ duyệt ≤ 30% trên ≥ 200 yêu cầu đủ phạm vi chạy mô phỏng. | ≥ 98% ca đạt và 0 lỗi nghiêm trọng trên 3.000 ca mới. Tỷ lệ duyệt ≤ 10% trên ≥ 500 yêu cầu chạy mô phỏng. |
+| 4. Mức tự động | Giao pilot Mức 0, bật Mức 1 cho ca đủ điều kiện khi đã qua cổng. | Thử Mức 2 sau quyết định nếu đủ điều kiện. | Xem xét Mức 3 khi Mức 2 đạt chất lượng và có người trực. |
+| 5. Cổng đánh giá | Mức 1 cần ≥ 95% đạt và 0 lỗi nghiêm trọng trên 300 ca độc lập. Trưởng QA và trưởng ca xác nhận. | Mức 2 cần 0 lỗi nghiêm trọng trên cùng 1.000 ca, đồng thời đạt chất lượng và tỷ lệ duyệt ở dòng 3. Trưởng QA, trưởng ca và phụ trách dữ liệu xác nhận. | Dùng cổng Mức 3 trong bảng NV3, có trưởng vận hành và trưởng QA xác nhận. |
+| 6. Điều kiện cần | 1 điều phối, 1 kỹ sư, 40 giờ chuyên gia nhà xe. Cần ca có đáp án, log và hàng đợi duyệt. Chốt phân quyền và lưu/xóa theo #5, thử 30 ca kiểm soát quyền, thông báo có AI và tập lùi về Mức 0. | Danh mục tuyến và ca trực đã duyệt, có người xử lý khi chuyển nhầm và đã chốt phân loại rủi ro. | Có cảnh báo theo tuyến, người trực và diễn tập lùi về Mức 2. Theo dõi thay đổi vị thế của tính năng khi nhà cung cấp ra bản tương đương. |
+| 7. Căn cứ kinh tế | Ước lượng Mức 1 tốn 1.800 đồng/yêu cầu, biên theo giá trị 55%. Trần pilot 8 triệu đồng gồm 3,2 triệu cho 40 giờ chuyên gia và 4,8 triệu cho kỹ thuật, hạ tầng, vận hành. Bấm giờ ≥ 30 cặp ca để kiểm tra giả định tiết kiệm. | Mức 2 ước 1.000 đồng/yêu cầu và biên 75%. Chỉ cân nhắc mở rộng khi chi phí đo được ≤ 40% giá trị đo được mỗi yêu cầu. | Mức 3 ước 600 đồng/yêu cầu và biên 85%. Chỉ xem xét khi lợi ích giảm duyệt bù chi phí tăng thêm để giám sát và trực ca. |
+| 8. Điều kiện dừng | NẾU đến tuần thử nào có ≥ 1 lỗi nghiêm trọng đã xác nhận THÌ ngắt tự gửi và lùi về Mức 0 ngay. NẾU VÀO ngày 90 có < 40 phiếu đúng trong 10 phút ở một trong hai tuần cuối, hoặc có tuần < 50 yêu cầu đủ phạm vi, THÌ dừng mở rộng và sửa luồng nhận yêu cầu. Ngừng chi mới ngay khi chi và cam kết chi chạm 8 triệu đồng. | Giữ Mức 1 nếu thiếu cỡ mẫu, chưa qua cổng hoặc chi phí > 40% giá trị đo được. | Giữ Mức 2 nếu cổng Mức 3 chưa đạt hoặc thiếu người trực. |
 
-- Ngày giao của tầng Bây giờ: <!-- Điền: ví dụ "ngày 60", hoặc ngày cụ thể -->
-- Ngày ra quyết định của tầng Tiếp theo: <!-- Điền: ví dụ "ngày 90", hoặc ngày cụ thể -->
+- Ngày giao của tầng Bây giờ: Ngày 60, giao pilot có nhân viên duyệt và thử được ở Mức 0. Ngày 90 đánh giá kết quả pilot.
+- Ngày ra quyết định của tầng Tiếp theo: Ngày 150, quyết định thử Mức 2 hay giữ Mức 1 theo cổng, chi phí và khả năng vận hành.
